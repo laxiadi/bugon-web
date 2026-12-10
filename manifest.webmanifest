@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "בוגון בנתיב המהיר",
+  "short_name": "בוגון",
+  "description": "בוגון בנתיב המהיר – משחק בעברית שמתרחש בהוד השרון",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d2f6b",
+  "theme_color": "#0d2f6b",
+  "categories": ["games"],
+  "icons": [
+    {
+      "src": "assets/title/bugon_standing.png",
+      "sizes": "737x1200",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
